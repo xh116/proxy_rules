@@ -1,0 +1,4 @@
+# Updated: Fri Dec 11 20:20:16 CST 2026
+host-suffix,imgur.com,imgur
+host-suffix,imgur.io,imgur
+host-suffix,imgurinc.com,imgur
